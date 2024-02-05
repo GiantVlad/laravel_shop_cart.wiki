@@ -12,7 +12,7 @@ php -r "if (hash_file('SHA384', '/tmp/composer-setup.php') === '$HASH') { echo '
 sudo php /tmp/composer-setup.php --install-dir=/usr/local/bin --filename=composer
 
 composer require spiral/roadrunner-cli
-
+sudo apt-get install php8.2-dev
 sudo apt-get install zlib1g-dev
 
 sudo pecl install grpc
