@@ -23,4 +23,7 @@ cd shop
 composer install
  ./vendor/bin/rr get-binary
 
+ cp .docker/roadrunner/config/rr.prod.yaml .rr.yaml
+vim .rr.yaml #edit
+
 ```
