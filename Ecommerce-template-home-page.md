@@ -20,7 +20,13 @@ sudo pecl install grpc
 cd ~
 git clone https://github.com/GiantVlad/laravel_shop_cart.git shop
 cd shop
+cp .env.example .env
+vim .env #edit
 composer install
+
+php artisan key:generate
+php artisan config:cache
+
  ./vendor/bin/rr get-binary
 
  cp .docker/roadrunner/config/rr.prod.yaml .rr.yaml
