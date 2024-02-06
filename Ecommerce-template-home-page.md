@@ -16,4 +16,10 @@ sudo apt-get install php8.2-dev
 sudo apt-get install zlib1g-dev
 
 sudo pecl install grpc
+
+cd ~
+git clone https://github.com/GiantVlad/laravel_shop_cart.git shop
+cd shop
+composer install
+ ./vendor/bin/rr get-binary
 ```
