@@ -22,4 +22,5 @@ git clone https://github.com/GiantVlad/laravel_shop_cart.git shop
 cd shop
 composer install
  ./vendor/bin/rr get-binary
+
 ```
