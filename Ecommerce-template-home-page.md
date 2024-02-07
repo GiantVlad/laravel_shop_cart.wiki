@@ -1,4 +1,7 @@
-# Temporal workflows
+# Temporal workflows + Roadrunner + Laravel on the Buntu 22.04
+install Redis and MySql
+https://redis.io/docs/install/install-redis/install-redis-on-linux/
+
 ```
 sudo add-apt-repository ppa:ondrej/php
 sudo apt update
