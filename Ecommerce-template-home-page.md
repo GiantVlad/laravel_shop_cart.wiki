@@ -1,6 +1,11 @@
 # Temporal workflow + Roadrunner + Laravel on the Ubuntu 22.04
 install Redis and MySql
+
 https://redis.io/docs/install/install-redis/install-redis-on-linux/
+
+Remove apache2
+
+https://phpcod.com/how-to-remove-apache2-from-ubuntu-server/
 
 ```
 sudo add-apt-repository ppa:ondrej/php
