@@ -18,6 +18,10 @@ composer require spiral/roadrunner-cli
 sudo apt-get install php8.2-dev
 sudo apt-get install zlib1g-dev
 
+./vendor/bin/rr get-binary
+
+edit .rr.ymal
+
 sudo pecl install grpc
 
 cd ~
