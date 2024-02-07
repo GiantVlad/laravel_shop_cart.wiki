@@ -1,4 +1,4 @@
-# Temporal workflows + Roadrunner + Laravel on the Buntu 22.04
+# Temporal workflow + Roadrunner + Laravel on the Ubuntu 22.04
 install Redis and MySql
 https://redis.io/docs/install/install-redis/install-redis-on-linux/
 
