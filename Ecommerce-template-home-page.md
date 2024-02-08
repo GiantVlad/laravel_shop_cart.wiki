@@ -23,6 +23,8 @@ composer require spiral/roadrunner-cli
 sudo apt-get install php8.2-dev
 sudo apt-get install zlib1g-dev
 
+ ./.temporalio/bin/temporal server start-dev --db-filename ./temporal/temporal.db --ui-port 8080
+
 ./vendor/bin/rr get-binary
 
 edit .rr.ymal
