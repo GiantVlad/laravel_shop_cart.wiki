@@ -19,9 +19,10 @@ HASH=`curl -sS https://composer.github.io/installer.sig`
 php -r "if (hash_file('SHA384', '/tmp/composer-setup.php') === '$HASH') { echo 'Installer verified'; } else { echo 'Installer corrupt'; unlink('composer-setup.php'); } echo PHP_EOL;"
 sudo php /tmp/composer-setup.php --install-dir=/usr/local/bin --filename=composer
 
-composer require spiral/roadrunner-cli
 sudo apt-get install php8.2-dev
 sudo apt-get install zlib1g-dev
+
+sudo pecl install grpc
 
  ./.temporalio/bin/temporal server start-dev --db-filename ./temporal/temporal.db --ui-port 8080
 
@@ -29,7 +30,6 @@ sudo apt-get install zlib1g-dev
 
 edit .rr.ymal
 
-sudo pecl install grpc
 
 cd ~
 git clone https://github.com/GiantVlad/laravel_shop_cart.git shop
