@@ -24,7 +24,7 @@ sudo apt-get install zlib1g-dev
 
 sudo pecl install grpc
 
- ./.temporalio/bin/temporal server start-dev --db-filename ./temporal/temporal.db --ui-port 8080
+ ./.temporalio/bin/temporal server start-dev --db-filename ./.temporalio/local.db --ui-port 8080
 
 ./vendor/bin/rr get-binary
 
